@@ -1,0 +1,6 @@
+{
+  "name": "AEROPIK",
+  "description": "Adaptive Oscillating Positive Expiratory Pressure (OPEP) Respiratory Research Platform with Physics-Based Airflow Estimation and Closed-Loop Control",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
